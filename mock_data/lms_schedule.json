@@ -1,0 +1,8 @@
+{
+    "student_123": {
+      "name": "Иван Иванов",
+      "current_module": 1,
+      "overdue_assignments": ["Практика 1.1"],
+      "next_deadline": "2026-07-05"
+    }
+  }

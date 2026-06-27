@@ -1,0 +1,42 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Локальные базы данных и логи
+chroma_db/
+logs/
+*.csv
+*.log
+*.jsonl
+
+# Конфигурация и секреты
+.env
+.env.local
+.env.*.local
+
+# Системные и IDE-файлы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Сборка и тестирование
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
